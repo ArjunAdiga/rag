@@ -17,6 +17,9 @@ eggs/
 lib/
 lib64/
 parts/
+docs/
+chroma_db/
+.env
 sdist/
 var/
 wheels/
